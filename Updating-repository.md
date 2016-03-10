@@ -1,0 +1,1 @@
+I think one should write some very clear instructions how to clone the repository, edit it and commit the changes.
